@@ -1,0 +1,142 @@
+.profilePage {
+    background-color: var(--accent);
+    padding: 24px 0;
+    min-height: calc(100vh - var(--header-height));
+}
+
+.profileLayout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 24px;
+}
+
+.profileHero {
+    padding: 0 !important;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.banner {
+    height: 160px;
+    background: linear-gradient(135deg, var(--linkedin-blue), #50a1ff);
+}
+
+.avatarSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 24px;
+    margin-top: -80px;
+}
+
+.avatarPlaceholder {
+    width: 140px;
+    height: 140px;
+    background: white;
+    border: 4px solid white;
+    border-radius: 50%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.profileInfo {
+    padding: 24px;
+}
+
+.profileInfo h1 {
+    font-size: 24px;
+    color: var(--text-color);
+    margin-bottom: 4px;
+}
+
+.headline {
+    font-size: 16px;
+    color: var(--text-color);
+    margin-bottom: 8px;
+}
+
+.location {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.contactInfo {
+    color: var(--linkedin-blue);
+    font-weight: 600;
+}
+
+.heroActions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.profileSection {
+    margin-bottom: 24px;
+}
+
+.profileSection h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.skillCloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.skillTag {
+    background: #e7f3ff;
+    color: var(--linkedin-blue);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.skillTag button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: var(--linkedin-blue);
+    padding: 0;
+}
+
+.addSkillForm {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.sidebar .sidebarMetric {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.sidebarMetric strong {
+    color: var(--linkedin-blue);
+}
+
+.editActions {
+    display: flex;
+    gap: 12px;
+}
+
+.editForm .input-group {
+    margin-bottom: 16px;
+}
+
+@media (max-width: 992px) {
+    .profileLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        display: none;
+    }
+}

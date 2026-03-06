@@ -1,0 +1,301 @@
+.dashboard {
+    padding-top: 40px;
+    padding-bottom: 80px;
+    min-height: 100vh;
+    background: radial-gradient(circle at top right, #f8faff, #eef2ff);
+}
+
+.dashboardHero {
+    margin-bottom: 40px;
+}
+
+.dashboardHero h1 {
+    font-size: 36px;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--text-color), var(--primary));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+}
+
+.dashboardHero p {
+    color: var(--text-muted);
+    font-size: 18px;
+}
+
+.dashboardGrid {
+    display: grid;
+    grid-template-columns: 320px 1fr 300px;
+    gap: 32px;
+    align-items: start;
+}
+
+@media (max-width: 1200px) {
+    .dashboardGrid {
+        grid-template-columns: 320px 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .dashboardGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Sidebar & Previews */
+.profilePreview {
+    overflow: hidden;
+    padding: 0 !important;
+    text-align: center;
+}
+
+.banner {
+    height: 100px;
+    background: linear-gradient(135deg, var(--primary), #818cf8);
+}
+
+.avatarContainer {
+    margin-top: -50px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.avatarPlaceholder {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: var(--card-bg);
+    border: 5px solid var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--primary);
+    box-shadow: var(--card-shadow);
+}
+
+.profileInfo {
+    padding: 0 24px 24px 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.profileInfo h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.stats {
+    display: flex;
+    padding: 20px 0;
+}
+
+.statItem {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+}
+
+.statItem span:first-child {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.count {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+/* Main Content */
+.mainContent {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.headerButtons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.editForm {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-color);
+}
+
+.labelWithAction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.polishBtn {
+    background: linear-gradient(135deg, #7c3aed, var(--primary));
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.polishBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+/* Skill Tags */
+.skillInputWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.skillTagsList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.editableSkill {
+    background: var(--accent);
+    color: var(--primary);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.editableSkill button {
+    background: none;
+    border: none;
+    color: var(--primary);
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    display: flex;
+}
+
+/* Application Status List */
+.appList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.appItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: all 0.2s;
+}
+
+.appItem:hover {
+    border-color: var(--primary);
+    transform: translateX(4px);
+}
+
+.iconBox {
+    width: 44px;
+    height: 44px;
+    background: var(--accent);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.appDetails {
+    flex: 1;
+}
+
+.appDetails h4 {
+    font-size: 15px;
+    margin-bottom: 2px;
+}
+
+.appDetails p {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+/* Side Info Cards */
+.recList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.recItem {
+    padding: 16px;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: all 0.2s;
+}
+
+.recItem:hover {
+    border-color: var(--primary);
+    transform: translateX(4px);
+}
+
+.recItem strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.recItem p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

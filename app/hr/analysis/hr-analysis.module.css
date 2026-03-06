@@ -1,0 +1,148 @@
+.analysisPage {
+    background: radial-gradient(circle at top left, #f8faff, #eef2ff);
+    padding: 60px 0;
+    min-height: 100vh;
+}
+
+.header {
+    margin-bottom: 48px;
+    text-align: center;
+}
+
+.title {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, var(--primary), #818cf8);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 18px;
+}
+
+.chartsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-bottom: 48px;
+}
+
+.chartCard {
+    padding: 40px !important;
+    border-radius: 24px !important;
+}
+
+.chartCard h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chartLegend {
+    font-size: 14px;
+    color: var(--text-muted);
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.funnelSection {
+    padding: 48px !important;
+    border-radius: 24px !important;
+    text-align: center;
+}
+
+.funnelSection h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 48px;
+}
+
+.funnelStats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.funnelItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+}
+
+.funnelValue {
+    font-size: 56px;
+    font-weight: 800;
+    color: var(--primary);
+    line-height: 1;
+}
+
+.funnelLabel {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.funnelArrow {
+    font-size: 40px;
+    color: var(--border-color);
+    animation: pulseArrow 2s infinite;
+}
+
+@keyframes pulseArrow {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: translateX(0);
+    }
+
+    50% {
+        opacity: 0.8;
+        transform: translateX(10px);
+    }
+}
+
+@media (max-width: 992px) {
+    .chartsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .funnelStats {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .funnelArrow {
+        transform: rotate(90deg);
+        animation: pulseArrowDown 2s infinite;
+    }
+}
+
+@keyframes pulseArrowDown {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: translateY(0) rotate(90deg);
+    }
+
+    50% {
+        opacity: 0.8;
+        transform: translateY(10px) rotate(90deg);
+    }
+}
